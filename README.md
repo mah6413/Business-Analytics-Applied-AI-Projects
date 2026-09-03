@@ -60,19 +60,31 @@ My goal is to develop production-ready AI systems that enhance organizational de
 
 # Featured Projects
 
-## Principal Component Analysis (PCA) in R for Dimensionality Reduction & Data Insights
+## Principal Component Analysis (PCA) — Consumer Segmentation
 
-Developed a Principal Component Analysis (PCA) project in R Markdown to analyze high-dimensional data and identify the key variables driving variation within the dataset. Applied statistical techniques including data standardization, covariance analysis, eigenvalue decomposition, and principal component extraction to reduce dimensionality while preserving the majority of informational variance.
+Developed a Principal Component Analysis (PCA) model in R to analyze shopping attitudes from **30 consumers across five consumer-attitude dimensions/variables**, reduce dimensionality, and identify underlying behavioral patterns for market segmentation.
 
-Performed exploratory data analysis and interpreted component loadings to uncover relationships between variables and transform complex datasets into interpretable insights. Created visualizations including scree plots, biplots, and variance contribution charts to support statistical interpretation and communicate findings effectively.
+**Key capabilities:**
 
-**Tools & Technologies:** R, R Markdown, ggplot2, dplyr, PCA (`prcomp`), statistical analysis, data visualization.
+* Analyzed survey data from **30 consumers across five shopping-attitude variables**
+* Standardized the five original dimensions to ensure comparability across consumer responses
+* Performed correlation analysis to identify relationships among consumer preferences
+* Applied PCA using `prcomp()` to reduce **five original dimensions to two principal components**
+* Identified two principal components explaining approximately **90.5% of total variance**
+* Interpreted PC1 as **Service Sensitivity / Service Expectations** and PC2 as **Discount / Value Orientation**
+* Projected all **30 consumers onto a two-dimensional PCA map** for behavioral analysis
+* Applied **k-means clustering (k = 3)** to identify distinct consumer segments
+* Translated statistical results into interpretable customer profiles and marketing insights
 
-**Business Value:**
+**Consumer segments identified:**
 
-This project demonstrates how statistical dimensionality reduction techniques can help organizations simplify complex datasets, identify the variables with the greatest influence on outcomes, and support more efficient data-driven decision-making. By reducing noise and redundancy within high-dimensional data, PCA can improve analytical performance, enhance visualization capabilities, and streamline downstream machine learning or predictive modeling workflows.
+* **Service-Oriented Shoppers** — prioritize respectful treatment, personalized assistance, and salesperson interaction
+* **Discount / Bargain Seekers** — prioritize value and bargains while placing less importance on store presentation
+* **Independent Department-Store Shoppers** — demonstrate lower discount orientation while preferring less salesperson interaction
 
-The analysis highlights practical applications of PCA in business analytics, including customer segmentation, operational performance analysis, risk assessment, and feature reduction for AI/ML models. The project showcases the ability to translate advanced statistical concepts into interpretable insights that can support strategic business and operational decisions.
+**Technologies:** R, R Markdown, `prcomp()`, k-means clustering, correlation analysis, PCA, statistical modeling, data visualization
+
+**Business value:** Demonstrates how dimensionality reduction and unsupervised learning can transform complex consumer survey data into actionable customer segments. By representing **30 consumers across five original dimensions using two principal components that preserve approximately 90.5% of total variance**, the analysis simplifies multidimensional customer data while retaining most of its informational value. The project demonstrates how PCA can identify the underlying factors driving consumer preferences, reduce redundant variables, and support customer segmentation, marketing strategy, targeting, positioning, and data-driven decision-making.
 
 ## Policy Content & Briefing Assistant (RAG System)
 

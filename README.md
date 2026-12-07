@@ -60,6 +60,63 @@ My goal is to develop production-ready AI systems that enhance organizational de
 
 # Featured Projects
 
+## Case 1: Nexus Logistics Solutions — Employee Training Effectiveness & Utilization Analysis
+
+### Project Overview
+
+Completed as part of the MS in Business Analytics & Applied AI program at the University of Rochester's Simon Business School, this project evaluated Nexus Logistics Solutions' Skill and Competencies Development Program using historical employee enrollment and assessment data from 2019–2023.
+
+The objective was to assess training effectiveness, identify utilization patterns across courses and geographic regions, and inform strategic decisions regarding virtual training delivery.
+
+### Technical Approach
+
+Developed a Python-based analytical workflow in Google Colab that included:
+
+- Integration of six relational datasets containing 19,242 enrollment and assessment records across 10 courses and 46 offices.
+- Exploratory data analysis (EDA), missing-value assessment, duplicate detection, and Interquartile Range (IQR) outlier identification.
+- Data cleaning, transformation, validation, and relational dataset merging.
+- Feature engineering to calculate proficiency gains, practical application gains, overall skill improvement, and employee participation rates.
+- Descriptive statistical analysis and data visualization across courses, geographic regions, offices, and time periods.
+- Development of business performance metrics and actionable managerial insights.
+
+### Key Findings
+
+- **Overall Training Effectiveness:** Employees demonstrated an average skill improvement of 30.4 percentage points.
+- **Proficiency and Application:** Average proficiency increased by 29.1 percentage points, while practical application increased by 31.8 percentage points.
+- **Course Effectiveness:** Supply Chain Optimization Strategies (Course 105) achieved the highest average improvement at 70.1 percentage points.
+- **Regional Effectiveness:** Europe achieved the highest average skill improvement at 32.0 percentage points.
+- **Program Utilization:** Logistics Software Essentials (Course 101) recorded the highest enrollment, with 3,663 enrollments.
+- **Enrollment Trends:** Annual enrollment peaked at 4,967 in 2021 before declining to 957 in 2023, warranting further investigation into data completeness.
+
+### Business Recommendations
+
+- Establish standardized training effectiveness and utilization KPIs.
+- Investigate geographic disparities in employee participation and learning outcomes.
+- Evaluate opportunities to expand virtual training through controlled pilot programs.
+- Leverage high-performing courses to identify transferable instructional practices.
+- Implement recurring analytics reporting to monitor program effectiveness and employee engagement.
+
+### Technologies & Skills
+
+- Python
+- Google Colab / Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SciPy
+- Exploratory Data Analysis (EDA)
+- Data Cleaning and Transformation
+- Feature Engineering
+- Statistical Analysis
+- Data Visualization
+- Business Analytics
+- KPI Development
+
+### Individual Contribution
+
+Led the technical data analysis and development of the Google Colab notebook, including data preprocessing, exploratory data analysis, feature engineering, statistical analysis, business metric development, and analytical visualizations to support evidence-based managerial recommendations.
+
 ## Principal Component Analysis (PCA) — Consumer Segmentation
 
 Developed a Principal Component Analysis (PCA) model in R to analyze shopping attitudes from **30 consumers across five consumer-attitude dimensions/variables**, reduce dimensionality, and identify underlying behavioral patterns for market segmentation.
